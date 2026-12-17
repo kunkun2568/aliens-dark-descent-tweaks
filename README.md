@@ -2,9 +2,9 @@
 
 Source of a pack of 12 gameplay tweaks for *Aliens: Dark Descent* (Steam). Each mod changes a handful of numbers in the game's data. The tools in this repository read the data from **your own** installation, change only those bytes and pack the result the way the game packs its own files.
 
-**Players: you do not need this repository.** Nothing downloadable lives here. Take the ready-made package from the mod's Nexus Mods page (in the Aliens: Dark Descent section, search for "Gameplay Tweaks Pack"), unpack it and copy the `ASF` folder into the game folder. Step by step: `installer/README.md`.
+**Players: you do not need this repository.** Nothing downloadable lives here. Take the ready-made package from [the mod's Nexus Mods page](https://www.nexusmods.com/aliensdarkdescent/mods/98) (in the Aliens: Dark Descent section you can also search for "Qianghua" or "Gameplay Tweaks Pack"; Nexus search looks at mod names only and has no Chinese), unpack it and copy the `ASF` folder into the game folder. Step by step: `installer/README.md`.
 
-中文：玩家不用下载这个仓库。到 N 网（Nexus Mods）的《异形：黑暗之门》分区搜「强化包」，下载压缩包，解压后把 `ASF` 文件夹复制进游戏目录。图文步骤见 `installer/README_zh-CN.md`。
+中文：玩家不用下载这个仓库。到 N 网（Nexus Mods）的《异形：黑暗之门》分区，直接打开 [强化包页面](https://www.nexusmods.com/aliensdarkdescent/mods/98)，或在搜索框里搜 `Qianghua` / `Gameplay Tweaks Pack`（N 网搜索只匹配模组名，只认英文和拼音，中文搜不到），下载压缩包，解压后把 `ASF` 文件夹复制进游戏目录。图文步骤见 `installer/README_zh-CN.md`。
 
 ## The mods
 
