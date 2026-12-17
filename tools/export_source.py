@@ -11,6 +11,7 @@ Usage:  python tools\\export_source.py          (then look at release\\src befor
 import io
 import os
 import shutil
+import stat
 import sys
 
 PROJ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -42,8 +43,14 @@ def tree(src, dst):
             copy(os.path.join(dp, f), os.path.join(dst, os.path.relpath(os.path.join(dp, f), src)))
 
 
+def _writable_retry(func, path, _exc):
+    """Let rmtree remove read-only files (git object files carry that attribute)."""
+    os.chmod(path, stat.S_IWRITE)
+    func(path)
+
+
 if os.path.isdir(OUT):
-    shutil.rmtree(OUT)  # our own previous export inside release\\
+    shutil.rmtree(OUT, onerror=_writable_retry)  # our own previous export inside release\\
 tree(os.path.join(PROJ, "specs"), os.path.join(OUT, "specs"))
 for readme in ("README.md", "README_zh-CN.md"):  # the script installer in installer\ is for this machine only
     copy(os.path.join(PROJ, "installer", readme), os.path.join(OUT, "installer", readme))
