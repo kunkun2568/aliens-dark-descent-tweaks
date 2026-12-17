@@ -1,0 +1,73 @@
+{
+ "name": "zModDroneSentryUp20",
+ "title": "无人机与哨戒炮数值上调约 20%",
+ "note": "战术无人机和我方哨戒炮（普通、三脚架）的生存、火力、射程等数值各上调约 20%。没动的：哨戒炮的伤害、暴击、断肢（敌方哨戒炮和它共用同一个伤害文件）；装填时间、造价这类越低越好的数值；护甲（原版是 0）；三脚架的精准度（原版已经是 100）。",
+ "edits": [
+  {
+   "asset": "Blueprint/Data/MarineClasses/PDA_TacticalDrone",
+   "set": {
+    "InitialLifeMax_Easy": 1.2,
+    "InitialLifeMax_Medium": 1.2,
+    "InitialLifeMax_Hard": 1.2,
+    "InitialLifeMax_VeryHard": 1.2,
+    "MovementSpeed": 600,
+    "RotationSpeed": 216,
+    "AimingRotationSpeed": 324,
+    "CharacterDodge": 60
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Weapons/PDA_Weapon_TacticalDrone",
+   "set": {
+    "MaxNbBulletInMagazine": 58,
+    "Range": 5400
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Damage/Weapon/PDA_Damage_Weapon_TacticalDrone",
+   "set": {
+    "DamageMin": 1.2,
+    "DamageMax": 1.2,
+    "CriticalChance": 0.3,
+    "DismemberChance": 0.3
+   }
+  },
+  {
+   "asset": "Blueprint/Data/MarineClasses/PDA_Sentry",
+   "set": {
+    "InitialLifeMax_Easy": 4.8,
+    "InitialLifeMax_Medium": 4.8,
+    "InitialLifeMax_Hard": 4.8,
+    "InitialLifeMax_VeryHard": 4.8,
+    "CharacterPrecision": 90,
+    "AimingRotationSpeed": 324,
+    "FlareBonusAccuracy_ForTarget": 12
+   }
+  },
+  {
+   "asset": "Blueprint/Data/MarineClasses/PDA_Sentry_Tripod",
+   "set": {
+    "InitialLifeMax_Easy": 4.8,
+    "InitialLifeMax_Medium": 4.8,
+    "InitialLifeMax_Hard": 4.8,
+    "InitialLifeMax_VeryHard": 4.8,
+    "AimingRotationSpeed": 324,
+    "FlareBonusAccuracy_ForTarget": 12
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Weapons/PDA_Weapon_SmartGun_Sentry",
+   "set": {
+    "MaxNbBulletInMagazine": 300,
+    "Range": 5400
+   }
+  },
+  {
+   "asset": "Blueprint/Effect/Perks/BP_Effect_Enhance_Sentry",
+   "set": {
+    "Modifiers[0].Value": 1.2,
+    "Duration": 72
+   }
+  }
+ ]
+}

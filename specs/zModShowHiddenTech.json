@@ -1,0 +1,13 @@
+{
+ "name": "zModShowHiddenTech",
+ "title": "显示隐藏科技「空中异形毒素」",
+ "note": "把「空中异形毒素」的“隐藏”从真改成假。它是一项可重复研发的项目：出现条件是侵蚀等级大于 1，效果是侵蚀等级 −1。这个包只改“隐藏”，没有改出现条件。",
+ "edits": [
+  {
+   "asset": "Blueprint/Data/Xenotech/PDA_XenoTech_AerialXenoToxin",
+   "set": {
+    "Hidden": false
+   }
+  }
+ ]
+}

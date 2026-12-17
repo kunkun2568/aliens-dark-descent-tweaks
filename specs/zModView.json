@@ -1,0 +1,20 @@
+{
+ "name": "zModView",
+ "title": "镜头与视野（A1 + A5）",
+ "note": "A1 镜头拉远 1.5 倍：室内最远 2000→3000、室外最远 3000→4500（Nexus #57 同款）。\nA5 手电筒全向照明：角度 55→359（Nexus #60 同款；不能写 360，会闪退）。",
+ "edits": [
+  {
+   "asset": "Blueprint/Data/Camera/PDA_Camera_Tactical",
+   "set": {
+    "Zoom_Indoor_Min": 3000,
+    "Zoom_Outdoor_Min": 4500
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Squad/PDA_LightFocus_DataAsset",
+   "set": {
+    "Angle": 359
+   }
+  }
+ ]
+}

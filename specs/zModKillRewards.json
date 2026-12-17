@@ -1,0 +1,52 @@
+{
+ "name": "zModKillRewards",
+ "title": "击杀奖励（D7 + D8）",
+ "note": "D7 击杀回更多指挥点：雄蜂 0.1→0.25、奔跑者 0.15→0.3、抱脸虫 0.05→0.1、碾压者和禁卫 1→2、皇后 2→4。\nD8 击杀给更多经验：碾压者和禁卫 1→2、皇后 2→4（只有这三种有经验字段；战士等没有，加不了）。",
+ "edits": [
+  {
+   "asset": "Blueprint/Data/AlienClasses/PDA_ClassDrone",
+   "set": {
+    "CommandPointRewardedOnKill": 0.25
+   }
+  },
+  {
+   "asset": "Blueprint/Data/AlienClasses/PDA_ClassDrone_PrologueLatimer",
+   "set": {
+    "CommandPointRewardedOnKill": 0.25
+   }
+  },
+  {
+   "asset": "Blueprint/Data/AlienClasses/PDA_ClassRunner",
+   "set": {
+    "CommandPointRewardedOnKill": 0.3
+   }
+  },
+  {
+   "asset": "Blueprint/Data/AlienClasses/PDA_ClassFacehugger",
+   "set": {
+    "CommandPointRewardedOnKill": 0.1
+   }
+  },
+  {
+   "asset": "Blueprint/Data/AlienClasses/PDA_ClassCrusher",
+   "set": {
+    "CommandPointRewardedOnKill": 2,
+    "ExperienceRewardedOnKill": 2
+   }
+  },
+  {
+   "asset": "Blueprint/Data/AlienClasses/PDA_ClassPraetorian",
+   "set": {
+    "CommandPointRewardedOnKill": 2,
+    "ExperienceRewardedOnKill": 2
+   }
+  },
+  {
+   "asset": "Blueprint/Data/AlienClasses/BP_AlienQueenDataAsset",
+   "set": {
+    "CommandPointRewardedOnKill": 4,
+    "ExperienceRewardedOnKill": 4
+   }
+  }
+ ]
+}

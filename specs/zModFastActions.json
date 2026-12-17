@@ -1,0 +1,389 @@
+{
+ "name": "zModFastActions",
+ "title": "所有动作快一倍（G1）",
+ "note": "63 处动作用时减半（黑客终端 30→15 秒、搜箱子 7.5→3.75、焊接和开关舱门 5→2.5、急救 8→4 等）。\n连同“已开门再开”的 4 处用时一起减半。",
+ "edits": [
+  {
+   "asset": "Blueprint/Data/Interaction/Ally/Heal/PDA_Interaction_FirstAid",
+   "set": {
+    "InteractionDuration": 4.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Ally/Heal/PDA_Interaction_Healing_Reanimation",
+   "set": {
+    "InteractionDuration": 7.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Ally/PDA_Interaction_EmbrayoExtraction",
+   "set": {
+    "InteractionDuration": 2.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Ally/PDA_Interaction_FollowMe",
+   "set": {
+    "InteractionDuration": 0.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Ally/PDA_Interaction_RepairRobot",
+   "set": {
+    "InteractionDuration": 5.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Ally/PDA_Interaction_StressPills_New",
+   "set": {
+    "InteractionDuration": 1.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/AntiAirTurret/PDA_Interaction_AA_FireMissile",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Bridge/PDA_Interaction_Bridge",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Cocoon/PDA_Interaction_OpenCocoon",
+   "set": {
+    "InteractionDuration": 5.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Cocoon/PDA_Interaction_OpenCocoon_NotActive",
+   "set": {
+    "InteractionDuration": 5.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/DataPad/PDA_Interaction_DataPAd",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Doors/Bulked/PDA_Interaction_BulkheadClose",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Doors/Bulked/PDA_Interaction_BulkheadClose_FromTerminal",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Doors/Bulked/PDA_Interaction_BulkheadOpen",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Doors/Bulked/PDA_Interaction_BulkheadOpen_FromTerminal",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Doors/Bulked/PDA_Interaction_BulkheadSas",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Doors/Bulked/PDA_Interaction_BulkheadSas_NoAcknow",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Doors/PDA_Interaction_Unweld",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Doors/PDA_Interaction_Weld",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Enemy/PDA_Interaction_XenoSampleExtraction",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Hideout/PDA_Interaction_Hideout_Rescue",
+   "set": {
+    "InteractionDuration": 1.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Hideout/PDA_Interaction_Hideout_RescueCivil",
+   "set": {
+    "InteractionDuration": 0.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/PowerLoader/PDA_Interaction_PowerLoader_Enter",
+   "set": {
+    "InteractionDuration": 1.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/PowerLoader/PDA_Interaction_PowerLoader_Leave",
+   "set": {
+    "InteractionDuration": 1.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/PowerLoader/PDA_Interaction_PowerLoader_Repair",
+   "set": {
+    "InteractionDuration": 0.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/ChemicalTracker/PDA_Interaction_ActivateChemicalTracker",
+   "set": {
+    "InteractionDuration": 3.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/DeployableMotionTracker/PDA_Interaction_ActivateDeployableMotionTracker",
+   "set": {
+    "InteractionDuration": 1.75
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/DeployableMotionTracker/PDA_Interaction_Repair_DMT",
+   "set": {
+    "InteractionDuration": 1.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/Minefield/PDA_Interaction_ActivateMineField",
+   "set": {
+    "InteractionDuration": 1.75
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/Sentry/PDA_Interaction_ActivateHeavySentry",
+   "set": {
+    "InteractionDuration": 10.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/Sentry/PDA_Interaction_ActivateSentry",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/Sentry/PDA_Interaction_ActivateTripod",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/Sentry/PDA_Interaction_EnhanceSentry",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/Sentry/PDA_Interaction_LiftUp",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/Sentry/PDA_Interaction_PickUp_Sentry",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/Sentry/PDA_Interaction_PickUp_Tripod",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/Sentry/PDA_Interaction_ReloadDrone",
+   "set": {
+    "InteractionDuration": 3.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/Sentry/PDA_Interaction_ReloadSentry",
+   "set": {
+    "InteractionDuration": 3.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/Sentry/PDA_Interaction_ReloadTripod",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/Sentry/PDA_Interaction_RepairAndPickUp_Sentry",
+   "set": {
+    "InteractionDuration": 5.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/Sentry/PDA_Interaction_RepairSentry",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/Sentry/PDA_Interaction_RepairTripod",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Skills/TacticalDrone/PDA_Interaction_Repair_TacticalDrone",
+   "set": {
+    "InteractionDuration": 1.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Storage/PDA_Interaction_PowerCore_Extraction",
+   "set": {
+    "InteractionDuration": 3.75,
+    "InteractionDurationAlreadyOpened": 0.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Storage/PDA_Interaction_SearchCorpseNEW",
+   "set": {
+    "InteractionDuration": 2.5,
+    "InteractionDurationAlreadyOpened": 0.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Storage/PDA_Interaction_SearchCrateNEW",
+   "set": {
+    "InteractionDuration": 3.75,
+    "InteractionDurationAlreadyOpened": 0.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Storage/PDA_Interaction_SearchCrate_1m",
+   "set": {
+    "InteractionDuration": 3.75,
+    "InteractionDurationAlreadyOpened": 0.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/SubLevelTransition/PDA_Interaction_CallSubLevelConnector",
+   "set": {
+    "InteractionDuration": 0.75
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Terminal/PDA_Interaction_ActivateCamera",
+   "set": {
+    "InteractionDuration": 5.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Terminal/PDA_Interaction_ChartMapTable",
+   "set": {
+    "InteractionDuration": 7.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Terminal/PDA_Interaction_DecryptAndUnlock",
+   "set": {
+    "InteractionDuration": 5.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Terminal/PDA_Interaction_DecryptAndUnlock_FromTerminal",
+   "set": {
+    "InteractionDuration": 5.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Terminal/PDA_Interaction_FromTerminal_UnlockDoor",
+   "set": {
+    "InteractionDuration": 5.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Terminal/PDA_Interaction_GenericObjectiveInteraction",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Terminal/PDA_Interaction_Hack",
+   "set": {
+    "InteractionDuration": 15.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Terminal/PDA_Interaction_ReactivateGenerator",
+   "set": {
+    "InteractionDuration": 10.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Terminal/PDA_Interaction_ReactivateMotionTracker",
+   "set": {
+    "InteractionDuration": 10.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Terminal/PDA_Interaction_Reactive_TheyCutThePowerCyclic",
+   "set": {
+    "InteractionDuration": 5.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Terminal/PDA_Interaction_SatCom",
+   "set": {
+    "InteractionDuration": 5.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Terminal/PDA_Interaction_Terminal_Fake",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Terminal/PDA_Interaction_Unlock",
+   "set": {
+    "InteractionDuration": 5.0
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Wall/PDA_Interaction_Demolition",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Interaction/Wall/PDA_Interaction_Demolition_Expert",
+   "set": {
+    "InteractionDuration": 2.5
+   }
+  }
+ ]
+}

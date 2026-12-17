@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.tmp
+
+# build output
+runtime/
+dist/
+release/
+
+# this machine's paths (see tools\paths.py)
+tools/local.*
+
+# game data never belongs in a source repository
+*.pak
+*.utoc
+*.ucas

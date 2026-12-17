@@ -1,0 +1,15 @@
+{
+ "name": "zModCarryX2",
+ "title": "携带上限翻倍",
+ "note": "每个陆战队员的基础携带量 1 → 2（7 个职业）；背包升级的加成 +1 → +2。\n强壮特长的携带加成（+2/+3 → +4/+6）在 zModPerksX2 里，那个包管所有天赋数值。",
+ "edits": [
+  {"asset": "Blueprint/Data/MarineClasses/PDA_ClassGunner", "set": {"CarryingCapacity[AmmoClip]": 2}},
+  {"asset": "Blueprint/Data/MarineClasses/PDA_ClassMedic", "set": {"CarryingCapacity[AmmoClip]": 2}},
+  {"asset": "Blueprint/Data/MarineClasses/PDA_ClassPrivate", "set": {"CarryingCapacity[AmmoClip]": 2}},
+  {"asset": "Blueprint/Data/MarineClasses/PDA_ClassRecon", "set": {"CarryingCapacity[AmmoClip]": 2}},
+  {"asset": "Blueprint/Data/MarineClasses/PDA_ClassRookie", "set": {"CarryingCapacity[AmmoClip]": 2}},
+  {"asset": "Blueprint/Data/MarineClasses/PDA_ClassSergeant", "set": {"CarryingCapacity[AmmoClip]": 2}},
+  {"asset": "Blueprint/Data/MarineClasses/PDA_ClassTecker", "set": {"CarryingCapacity[AmmoClip]": 2}},
+  {"asset": "Blueprint/Effect/Upgrades/BP_Effect_Backpack", "set": {"Modifiers[0].Value": 2.0}}
+ ]
+}

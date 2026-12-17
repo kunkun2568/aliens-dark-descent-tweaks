@@ -1,0 +1,13 @@
+{
+ "name": "zModTrackerRange",
+ "title": "可部署追踪器范围（H2）",
+ "note": "可部署运动追踪器探测范围 6000 → 9000。",
+ "edits": [
+  {
+   "asset": "Blueprint/Data/MotionTracker/PDA_MotionTracker_Deployable",
+   "set": {
+    "fDist_Max": 9000
+   }
+  }
+ ]
+}

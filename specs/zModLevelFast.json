@@ -1,0 +1,13 @@
+{
+ "name": "zModLevelFast",
+ "title": "升级所需经验减半",
+ "note": "2 到 15 级所需经验：6、7、8、9、10、11、12、13、14、15、16、17、18、19 → 3、4、4、5、5、6、6、7、7、8、8、9、9、10。\n四舍五入，所以奇数级实际略少于一半。击杀给的经验不变（要改见 zModKillRewards）。",
+ "edits": [
+  {"asset": "Blueprint/Data/MarineLeveling/DT_MarineLeveling", "set": {
+   "Row[2].XPPointsRequired": 3, "Row[3].XPPointsRequired": 4, "Row[4].XPPointsRequired": 4,
+   "Row[5].XPPointsRequired": 5, "Row[6].XPPointsRequired": 5, "Row[7].XPPointsRequired": 6,
+   "Row[8].XPPointsRequired": 6, "Row[9].XPPointsRequired": 7, "Row[10].XPPointsRequired": 7,
+   "Row[11].XPPointsRequired": 8, "Row[12].XPPointsRequired": 8, "Row[13].XPPointsRequired": 9,
+   "Row[14].XPPointsRequired": 9, "Row[15].XPPointsRequired": 10}}
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "name": "zModSniperFast",
+ "title": "狙击枪快打",
+ "note": "精确射击的延迟 1.0 → 0.2 秒（技能说明原文：最近的持狙击枪的士兵延迟 N 秒后打出一发）；狙击枪伤害 5–15 → 10–30；装填 3 → 1.5 秒。\n换枪动作、抬枪动作、射击后的恢复时间不在数据文件里，这个包改不到；无视障碍也做不到。",
+ "edits": [
+  {"asset": "Blueprint/Data/Skills/PDA_Skill_PrecisionShot", "set": {"AimDuration": 0.2}},
+  {"asset": "Blueprint/Data/Damage/Weapon/PDA_Damage_Weapon_M42A_ScopeRifle", "set": {"DamageMin": 10.0, "DamageMax": 30.0}},
+  {"asset": "Blueprint/Data/Weapons/PDA_Weapon_M42A_ScopeRifle", "set": {"ReloadTime": 1.5}}
+ ]
+}

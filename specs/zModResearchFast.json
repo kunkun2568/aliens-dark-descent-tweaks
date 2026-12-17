@@ -1,0 +1,79 @@
+{
+ "name": "zModResearchFast",
+ "title": "研发时间减半（F5，只改时间）",
+ "note": "每项研发 4 天 → 2 天。样本消耗不变（原版每项 10 个）。",
+ "edits": [
+  {
+   "asset": "Blueprint/Data/Research/PDA_Research_AdvancedXenoSampleExtractor",
+   "set": {
+    "Duration": 2
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Research/PDA_Research_AerialXenoToxin",
+   "set": {
+    "Duration": 2
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Research/PDA_Research_AntiAcidGel",
+   "set": {
+    "Duration": 2
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Research/PDA_Research_ChitineKevlarPlates",
+   "set": {
+    "Duration": 2
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Research/PDA_Research_ExtractionDevice",
+   "set": {
+    "Duration": 2
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Research/PDA_Research_HiveJammer",
+   "set": {
+    "Duration": 2
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Research/PDA_Research_HiveTranquilizer",
+   "set": {
+    "Duration": 2
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Research/PDA_Research_PheromoneMine",
+   "set": {
+    "Duration": 2
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Research/PDA_Research_Pheromones",
+   "set": {
+    "Duration": 2
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Research/PDA_Research_SoothingSerum",
+   "set": {
+    "Duration": 2
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Research/PDA_Research_StasisGrenade",
+   "set": {
+    "Duration": 2
+   }
+  },
+  {
+   "asset": "Blueprint/Data/Research/PDA_Research_XenoZip",
+   "set": {
+    "Duration": 2
+   }
+  }
+ ]
+}

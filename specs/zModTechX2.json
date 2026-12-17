@@ -1,0 +1,13 @@
+{
+ "name": "zModTechX2",
+ "title": "异形科技效果翻倍（只翻能改的）",
+ "note": "凯夫拉甲片护甲 +1 → +2；XenoZip 血量 +1 → +2；信息素地雷 6 → 12 个；停滞手雷持续 5 → 10 秒；\n提取装置充能 1 → 2；高级样本提取器掉落加成 5 → 10、采集加成 0.5 → 1。\n没翻的：倍率类（蜂巢干扰器 0.85、停滞手雷减速比例 0.5、停滞减速效果 0.25），翻倍反而变差或没有意义。",
+ "edits": [
+  {"asset": "Blueprint/Data/Xenotech/PDA_XenoTech_ChitineKevlarPlates", "set": {"ArmorBonus": 2.0}},
+  {"asset": "Blueprint/Data/Xenotech/PDA_XenoTech_XenoZip", "set": {"HealthPointBonus": 2.0}},
+  {"asset": "Blueprint/Data/Xenotech/PDA_XenoTech_PheromoneMines", "set": {"NbCharge": 12}},
+  {"asset": "Blueprint/Data/Xenotech/PDA_XenoTech_Stasis_Grenade", "set": {"AreaDuration": 10.0}},
+  {"asset": "Blueprint/Data/Xenotech/PDA_XenoTech_ExtractionDevice", "set": {"NbCharge": 2}},
+  {"asset": "Blueprint/Data/Xenotech/PDA_XenoTech_AdvancedXenoSampleExtractor", "set": {"DropBonusRate": 10.0, "GatheringBonusRate": 1.0}}
+ ]
+}

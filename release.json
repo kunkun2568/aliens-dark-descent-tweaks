@@ -1,0 +1,34 @@
+{
+ "name": "AliensDarkDescent-GameplayTweaksPack",
+ "title_en": "Gameplay Tweaks Pack - Aliens: Dark Descent",
+ "title_zh": "《异形：黑暗之门》强化包",
+ "version": "1.0.0",
+ "author": "Tianzhu",
+ "github": "",
+ "nexus": "",
+ "game": {
+  "name": "Aliens: Dark Descent",
+  "appid": "1150440",
+  "buildid": "21779086",
+  "menu_build": "125579"
+ },
+ "order": [
+  "zModCarryX2", "zModPerksX2", "zModLevelFast", "zModKillRewards", "zModFastActions",
+  "zModResearchFast", "zModTechX2", "zModShowHiddenTech", "zModDroneSentryUp20", "zModSniperFast",
+  "zModTrackerRange", "zModView"
+ ],
+ "titles": {
+  "zModCarryX2": {"en": "Carrying capacity 1 -> 2, Pouches +1 -> +2", "zh": "弹药携带 1→2，物资袋 +1→+2"},
+  "zModPerksX2": {"en": "Perk and upgrade bonuses at 3x vanilla", "zh": "天赋和升级的数值调成原版 3 倍"},
+  "zModLevelFast": {"en": "About half the XP needed per level", "zh": "升级所需经验大约减半"},
+  "zModKillRewards": {"en": "More command points and XP per kill", "zh": "击杀回更多指挥点和经验"},
+  "zModFastActions": {"en": "63 interactions take half the time", "zh": "63 种动作用时减半"},
+  "zModResearchFast": {"en": "Research takes 2 days instead of 4", "zh": "研发 4 天变 2 天"},
+  "zModTechX2": {"en": "Xenotech effects doubled", "zh": "异形科技效果翻倍"},
+  "zModShowHiddenTech": {"en": "Shows the hidden Aerial Xeno Toxin research", "zh": "显示隐藏科技「空中异形毒素」"},
+  "zModDroneSentryUp20": {"en": "Tactical drone and sentry guns +20% (damage unchanged)", "zh": "战术无人机和哨戒炮数值 +20%（伤害不变）"},
+  "zModSniperFast": {"en": "Sniper rifle: faster Precision Shot, more damage, faster reload", "zh": "狙击枪：精确射击更快，伤害更高，装填更快"},
+  "zModTrackerRange": {"en": "Deployable motion tracker range 6000 -> 9000", "zh": "可部署追踪器范围 6000→9000"},
+  "zModView": {"en": "Camera zooms out further, 359-degree flashlight", "zh": "镜头拉远，手电全向"}
+ }
+}

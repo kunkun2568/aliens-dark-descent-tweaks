@@ -1,0 +1,30 @@
+{
+ "name": "zModPerksX2",
+ "title": "天赋数值上调（原版 3 倍；包名沿用 zModPerksX2）",
+ "note": "12-14 按天柱的意思在翻倍的基础上再上调一档：小数字 +1，其余 +50%，也就是原版的 3 倍。\n坚韧护甲 +1/+2/+3 → +3/+6/+9；大胆勇气 +10/+15 → +30/+45；死眼暴击 +12.5% → +37.5%、+37.5% → +87.5%（3 倍是 112.5%，压到 87.5%，免得超过 100%）；\n神枪手命中 +5/+15 → +15/+45；强壮携带 +2/+3 → +6/+9；复仇者 5/10/15 → 15/30/45；搜刮者 10%/20%/30% → 30%/60%/90%；\n鼓舞气质勇气 +10 → +30；无线电背包指挥点上限 +1 → +3；\n升级：瞄准镜命中 +5 → +15、断骨者 +1 → +3、荣誉勋章勇气 +5 → +15、追踪系统命中 +10 → +30。\n没动的三类：倍率类（快手、快枪手、潜行渗透、紧急外科医生、急救专家、扩容弹匣）；\n含义看不出的（钢铁意志、高级无线电背包）；负面特质和负面状态（胆小鬼、近视、疲劳）。团队精神（指挥点上限）也没动。",
+ "edits": [
+  {"asset": "Blueprint/Data/MarineAttributes/Common/PDA_Attribute_Hardened_Level1", "set": {"AmountOfExtraArmor": 3.0}},
+  {"asset": "Blueprint/Data/MarineAttributes/Common/PDA_Attribute_Hardened_Level2", "set": {"AmountOfExtraArmor": 6.0}},
+  {"asset": "Blueprint/Data/MarineAttributes/Common/PDA_Attribute_Hardened_Level3", "set": {"AmountOfExtraArmor": 9.0}},
+  {"asset": "Blueprint/Data/MarineAttributes/Common/PDA_Attribute_Bold_Level2", "set": {"AmountOfExtraBravery": 30.0}},
+  {"asset": "Blueprint/Data/MarineAttributes/Common/PDA_Attribute_Bold_Level3", "set": {"AmountOfExtraBravery": 45.0}},
+  {"asset": "Blueprint/Data/MarineAttributes/Common/PDA_Attribute_DeadEye_Level1", "set": {"CriticalChanceAdded": 0.375}},
+  {"asset": "Blueprint/Data/MarineAttributes/Common/PDA_Attribute_DeadEye_Level3", "set": {"CriticalChanceAdded": 0.875}},
+  {"asset": "Blueprint/Data/MarineAttributes/Common/PDA_Attribute_SharpShooter_Level1", "set": {"MarineAccuracyBonus": 15.0}},
+  {"asset": "Blueprint/Data/MarineAttributes/Common/PDA_Attribute_SharpShooter_Level3", "set": {"MarineAccuracyBonus": 45.0}},
+  {"asset": "Blueprint/Data/MarineAttributes/Common/PDA_Attribute_Strong_Level2", "set": {"CarryingCapacityAddition": 6.0}},
+  {"asset": "Blueprint/Data/MarineAttributes/Common/PDA_Attribute_Strong_Level3", "set": {"CarryingCapacityAddition": 9.0}},
+  {"asset": "Blueprint/Data/MarineAttributes/Common/PDA_Attribute_Avenger_Level1", "set": {"RetributionGainMultiplier": 15.0}},
+  {"asset": "Blueprint/Data/MarineAttributes/Common/PDA_Attribute_Avenger_Level2", "set": {"RetributionGainMultiplier": 30.0}},
+  {"asset": "Blueprint/Data/MarineAttributes/Common/PDA_Attribute_Avenger_Level3", "set": {"RetributionGainMultiplier": 45.0}},
+  {"asset": "Blueprint/Data/MarineAttributes/PDA_Attribute_Looter_Level1", "set": {"LootBonus": 0.3}},
+  {"asset": "Blueprint/Data/MarineAttributes/PDA_Attribute_Looter_Level2", "set": {"LootBonus": 0.6}},
+  {"asset": "Blueprint/Data/MarineAttributes/PDA_Attribute_Looter_Level3", "set": {"LootBonus": 0.9}},
+  {"asset": "Blueprint/Data/Upgrades/PDA_Upgrade_TrackingSystem", "set": {"AccuracyToAdd": 30.0}},
+  {"asset": "Blueprint/Effect/Perks/BP_Effect_Charismatic", "set": {"Modifiers[0].Value": 30.0}},
+  {"asset": "Blueprint/Effect/Perks/SquadPerk/BP_Effect_Squad_RadioBackPack", "set": {"Modifiers[0].Value": 3.0}},
+  {"asset": "Blueprint/Effect/Upgrades/BP_Effect_AimingSight", "set": {"Modifiers[0].Value": 15.0}},
+  {"asset": "Blueprint/Effect/Upgrades/BP_Effect_BoneBreaker", "set": {"Modifiers[0].Value": 3.0}},
+  {"asset": "Blueprint/Effect/Upgrades/BP_Effect_HonourRibbons", "set": {"Modifiers[0].Value": 15.0}}
+ ]
+}
