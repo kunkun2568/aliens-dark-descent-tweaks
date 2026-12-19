@@ -98,3 +98,7 @@ The tools and specs in this repository are under the MIT license (see `LICENSE`)
 ## Credit and disclosure
 
 Made by Tianzhu. The values were chosen by the author. The tools and these texts were written with the help of an AI coding assistant.
+
+## Disclaimer
+
+This is an unofficial fan project and is not affiliated with or endorsed by the game's developer or publisher. The tools and specifications are provided "as is", without warranty of any kind, express or implied. Use them at your own risk: back up your game files and saves before use. Game updates may break the tools or mods.
